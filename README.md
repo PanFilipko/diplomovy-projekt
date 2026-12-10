@@ -17,34 +17,20 @@ Minimálne asymetrické grafy.
 
 ## Kalendár
 
-### Február
-- 20.02 Vytvorenie GitGub stránky a Tamplatu na diplomovú prácu v Overleafe
-- 27.02 Hľadanie materiálov a článkov
+### Oktoóber
+- 02.10 Prvé stretnutie cez MS Teams.
+- 09.10 Prvé stretnutie so školiteľkou a naplánovanie práce na tento semester.
+- 23.10 Štúdium diplomovej práce SYMMETRIES OF COMBINATORIAL STRUCTURES od Matúša Gala. (90 strán pdf)
+### November
+- 06.11 Štúdium bakalárskej práce Asymmetric graphs od Simony Dubekovej. (60 strán pdf)
+- 20.11 Zoznamovanie sa so syntaxou programovacieho prostredia GAP.
+        Začiatok vyrábania monoidu automorfyzmov pre graf X1.
 
-### Marec
-- 06.03 Štúdium knihy Contemporary Abstract Algebra od autora Joseph A. Gallian siedme vydanie, kapitoly: 
-    - 0 Preliminaries
-    - 1 Introduction to Groups
-- 20.03 Štúdium knihy Contemporary Abstract Algebra od autora Joseph A. Gallian siedme vydanie, kapitoly: 
-    - 2 Groups
-    - 3 Finite Groups; Subgroups
-    - 4 Cyclic Groups
+### December
+- 04.12 Dokončovanie monoidu.
+        Vytvorenie interaktívneho zobrazenia monoidov automorfizmov grafov X1 a X8. 
+- 10.12 Tvorba finálnej prezentácie. 
 
-### Apríl
-- 03.04 Štúdium knihy Contemporary Abstract Algebra od autora Joseph A. Gallian siedme vydanie, kapitoly: 
-    - 5 Permutation Groups
-    - 6 Isomorphisms
-    - 7 Cosets and Lagrange’s Theorem
-- 17.04 Štúdium knihy Contemporary Abstract Algebra od autora Joseph A. Gallian siedme vydanie, kapitoly: 
-    - 8 External Direct Products
-    - 9 Normal Subgroups and Factor Groups
-    - 10 Group Homomorphisms
-    - 11 Fundamental Theorem of Finite Abelian Groups
-
-### Máj
-- 01.05 Prepísanie Teórie potrebnej k Grupám do Diplomovej práce
-- 08.05 Doplnenie Diplomovej práce o teóriu k asymetrickým grafom
-- 10.05 Spracovanie prezentácie na diplomový projekt
 
 ## Aktuálna verzia
 
