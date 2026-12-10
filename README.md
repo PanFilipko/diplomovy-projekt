@@ -11,7 +11,8 @@ Minimálne asymetrické grafy.
 ## Ciele projektu
 
 - [x] Štúdijum materiálov a článkov
-- [X] Zapísanie naštudovanej teórie do diplomovej práce
+- [X] Zoznámenie sa s programovacím jazykom GAP
+- [X] Vytvorenie prototypu monoidu
 
 ---
 
